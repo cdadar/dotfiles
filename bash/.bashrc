@@ -97,3 +97,7 @@ export SDKMAN_DIR="$HOME/.sdkman"
 if [ -f "$HOME/.bashrc.local" ]; then
     . "$HOME/.bashrc.local"
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/chens/.local/bin:$PATH"

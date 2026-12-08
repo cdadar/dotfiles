@@ -108,6 +108,13 @@ export ANDROID_HOME="$HOME/Library/Android/sdk"
 # 这些输出才能定（overlay 下可按 alt+o 临时隐藏，见 pi-ask-user README）
 export PI_ASK_USER_DISPLAY_MODE=inline
 
+# pi-cursor-sdk：关掉 Cursor 原生工具并把 Pi 内置工具经 bridge 暴露，避免绕过
+# bash-guard（原生回放 cursor-replay-* 无法执行前拦截）；同时关 ambient
+# settingSources，防止剥离 ~/.pi/agent/AGENTS.md 或混入 Cursor 裸盘配置
+export PI_CURSOR_NATIVE_TOOLS=0
+export PI_CURSOR_EXPOSE_BUILTIN_TOOLS=1
+export PI_CURSOR_SETTING_SOURCES=none
+
 # ========================
 # 编辑器 / SSH
 # ========================
